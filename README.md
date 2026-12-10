@@ -118,26 +118,41 @@ one JSON registry, zero dependencies
 <p>
   <img src="assets/icons/image-forge.svg" alt="" aria-hidden="true" width="32" height="32" align="absmiddle" />
   <code><b>CORE</b></code> <code><a href="https://github.com/x-rush/image-forge"><b>image-forge</b></a></code><br />
-  <code>&gt; model registry · edit routing · spend budgeting</code><br />
-  <code>channels = fal.ai · Replicate</code><br />
+  <code>&gt; registry v2 · dual channel · dry-run · budget gate</code><br />
+  <code>channels = fal.ai (default) · Replicate (first-class)</code><br />
   <code># 多通道 AI 生图引擎：模型注册表、编辑路由、预算管控</code>
 </p>
 
 <p>
   <img src="assets/icons/music-forge.svg" alt="" aria-hidden="true" width="32" height="32" align="absmiddle" />
   <code><b>CORE</b></code> <code><a href="https://github.com/x-rush/music-forge"><b>music-forge</b></a></code><br />
-  <code>&gt; one JSON registry, model routing</code><br />
-  <code>channels = Suno · Mureka</code><br />
+  <code>&gt; registry v2 · dry-run · verify</code><br />
+  <code>channels = Suno (AceDataCloud) · Mureka (useapi)</code><br />
   <code># 多通道 AI 音乐引擎：单一注册表路由模型，零依赖</code>
 </p>
 
 <p>
   <img src="assets/icons/video-forge.svg" alt="" aria-hidden="true" width="32" height="32" align="absmiddle" />
   <code><b>CORE</b></code> <code><a href="https://github.com/x-rush/video-forge"><b>video-forge</b></a></code><br />
-  <code>&gt; generation · voiceover · assembly</code><br />
-  <code>channels = Wan3.0 · Seedance · ffmpeg</code><br />
+  <code>&gt; generation · voiceover · ASR · assembly</code><br />
+  <code>channels = fal.ai (default) · Replicate · Doubao/ElevenLabs TTS</code><br />
   <code># 多通道 AI 视频引擎：生成、配音与成片组装</code>
 </p>
+
+<p>
+  <img src="assets/icons/image-forge.svg" alt="" aria-hidden="true" width="32" height="32" align="absmiddle" />
+  <code><b>SHARED</b></code> <code><a href="https://github.com/x-rush/forge-core"><b>forge-core</b></a></code><br />
+  <code>&gt; transports · price parsing · schema harvest · registry sync</code><br />
+  <code>vendored by image/music/video-forge · sha256 locked</code><br />
+  <code># 三引擎共享的零依赖底座（fal/Replicate 传输、价格解析、免 token 采集）</code>
+</p>
+
+```bash
+rush@github:~$ forge --release
+image-forge v2.0.0 · music-forge v2.0.0 · video-forge v2.0.0 · forge-core v1.1.0
+# registry v2（模型×通道×操作×参数×价格）+ dry-run 预检 + 无密钥 CI
+# live verified: 2026-11-30 / 2026-12-07（fal + Replicate 双通道图/视频）
+```
 
 <p align="center"><img src="assets/divider.svg" alt="" aria-hidden="true" width="100%" /></p>
 
