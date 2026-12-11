@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="Forge Core pixel chip icon">
+  <path d="M3 1H29L31 3V29L29 31H3L1 29V3Z" fill="#0D1321" stroke="#294154"/>
+  <g shape-rendering="crispEdges">
+    <rect x="9" y="9" width="14" height="14" fill="#5DEFFF"/>
+    <rect x="12" y="12" width="8" height="8" fill="#0D1321"/>
+    <rect x="14" y="14" width="4" height="4" fill="#B8F35A"/>
+    <path d="M13 5H15V9H13ZM17 5H19V9H17ZM13 23H15V27H13ZM17 23H19V27H17ZM5 13H9V15H5ZM23 13H27V15H23ZM5 17H9V19H5ZM23 17H27V19H23Z" fill="#9D7CFF"/>
+    <rect x="18" y="6" width="2" height="2" fill="#FF6B35"/>
+  </g>
+</svg>

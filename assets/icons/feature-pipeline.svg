@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="Feature Pipeline pixel gate icon">
+  <path d="M3 1H29L31 3V29L29 31H3L1 29V3Z" fill="#0D1321" stroke="#294154"/>
+  <g shape-rendering="crispEdges">
+    <rect x="5" y="6" width="4" height="20" fill="#5DEFFF"/>
+    <rect x="11" y="6" width="4" height="20" fill="#9D7CFF"/>
+    <rect x="17" y="6" width="4" height="20" fill="#5DEFFF"/>
+    <rect x="23" y="6" width="4" height="20" fill="#294154"/>
+    <rect x="11" y="12" width="10" height="8" fill="#0D1321"/>
+    <rect x="13" y="14" width="6" height="4" fill="#B8F35A"/>
+    <rect x="23" y="6" width="4" height="4" fill="#FF6B35"/>
+  </g>
+</svg>
