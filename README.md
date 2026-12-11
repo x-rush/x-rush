@@ -52,7 +52,7 @@ one person. four classes. full party.
 <p>
   <img src="assets/sprites/architect.svg" alt="" aria-hidden="true" width="40" height="40" align="absmiddle" />
   <code><b>SLOT 02</b> · ARCHITECT</code><br />
-  <code>&gt; loadout = app-dev-workflow</code><br />
+  <code>&gt; loadout = app-dev-workflow · feature-pipeline</code><br />
   <code># 设计让智能体真正能交付的工作流，而不只是会写代码</code>
 </p>
 
@@ -101,6 +101,13 @@ not just tools, but the workflows that ship
   <code># 专业人像修图方法论：穷尽分析、一次成图、身份锚点校验</code>
 </p>
 
+<p>
+  <img src="assets/icons/feature-pipeline.svg" alt="" aria-hidden="true" width="32" height="32" align="absmiddle" />
+  <code><b>Q-04</b></code> <code><a href="https://github.com/x-rush/feature-pipeline"><b>feature-pipeline</b></a></code><br />
+  <code>&gt; strong model decides · cheap model executes · gates verify</code><br />
+  <code># 强模型做决策、便宜模型做执行、四道闸门可核验（含内容生产任务的出口路由）</code>
+</p>
+
 <p align="center"><img src="assets/divider.svg" alt="" aria-hidden="true" width="100%" /></p>
 
 ## 04 / FORGE SYSTEM
@@ -140,7 +147,7 @@ one JSON registry, zero dependencies
 </p>
 
 <p>
-  <img src="assets/icons/image-forge.svg" alt="" aria-hidden="true" width="32" height="32" align="absmiddle" />
+  <img src="assets/icons/forge-core.svg" alt="" aria-hidden="true" width="32" height="32" align="absmiddle" />
   <code><b>SHARED</b></code> <code><a href="https://github.com/x-rush/forge-core"><b>forge-core</b></a></code><br />
   <code>&gt; transports · price parsing · schema harvest · registry sync</code><br />
   <code>vendored by image/music/video-forge · sha256 locked</code><br />
@@ -160,8 +167,8 @@ image-forge v2.0.0 · music-forge v2.0.0 · video-forge v2.0.0 · forge-core v1.
 
 ```bash
 rush@github:~$ lsmod | wc -l
-39
-# 39 个模块全部加载，不折叠，不藏家伙
+41
+# 41 个模块全部加载，不折叠，不藏家伙
 ```
 
 <p><code>[01] LANG.SYS</code> <code># 07 modules · 语言</code></p>
