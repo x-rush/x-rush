@@ -32,6 +32,13 @@ rush@github:~$ uptime
 # 2021 年起公开构建，至今没停过
 ```
 
+<p align="center">
+  <a href="https://x-rush.ai"><img src="https://img.shields.io/badge/site-x--rush.ai-0D1321?style=for-the-badge&logo=safari&logoColor=5DEFFF" alt="x-rush.ai" /></a>
+  <a href="https://x.com/xrushai"><img src="https://img.shields.io/badge/X-@xrushai-0D1321?style=for-the-badge&logo=x&logoColor=5DEFFF" alt="@xrushai" /></a>
+</p>
+
+<p align="center"><code>ENGINES</code> image-forge · video-forge · music-forge · forge-core　<code>SKILLS</code> photo-retouch · app-dev-workflow · feature-pipeline</p>
+
 <p align="center"><img src="assets/divider.svg" alt="" aria-hidden="true" width="100%" /></p>
 
 ## 02 / PARTY MEMBERS
