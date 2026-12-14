@@ -39,6 +39,15 @@ rush@github:~$ uptime
 
 <p align="center"><code>ENGINES</code> image-forge · video-forge · music-forge · forge-core　<code>SKILLS</code> photo-retouch · app-dev-workflow · feature-pipeline</p>
 
+```bash
+rush@github:~$ ./now --status
+# 发布：image/video/music-forge v2.1.1 · forge-core v1.2.0（双通道 + 实扣记账 + 零成本体检）
+# 在测：同一 prompt 跑 5 个模型×通道，验证「贵的模型不一定对」——数据与产物全部公开
+# 在建：代码生成动画的审美评测（文本模型写代码 → 渲染成片 → 好不好看、像不像爆款）
+```
+
+<p align="center"><sub>Everything ships with a verifiable gate: offline checks without API keys, real measured costs, and every claim traceable to a run.</sub></p>
+
 <p align="center"><img src="assets/divider.svg" alt="" aria-hidden="true" width="100%" /></p>
 
 ## 02 / PARTY MEMBERS
